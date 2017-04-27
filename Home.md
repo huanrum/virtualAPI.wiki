@@ -1,4 +1,4 @@
-使用它，主要是配置自己的<i>config.json</i>文件。<br>
+使用它，主要是配置自己的<i>config</i>文件夹里面的json文件。<br>
 它的内容是一个键值对<strong>url</strong>和<strong>返回数据</strong>，url里面可以带参数 login/:user,返回数据里面也是可以带参数的，使用同样的结构 :user.<br>
 {<br>
 "/ana/:user": {<i>//带有参数:user</i><br>
